@@ -1,1 +1,0 @@
-Projeto de um Jogo 2D para disciplina de Programação Orientada à Objetos da Universidade de Brasília.
