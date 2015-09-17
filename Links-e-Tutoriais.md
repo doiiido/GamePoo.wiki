@@ -18,3 +18,12 @@ http://classic.scottr.org/presentations/git-in-5-minutes/
 
 Aprendam como funciona o github para contribuirem com o projeto:
 https://guides.github.com/activities/contributing-to-open-source/
+
+Ensina como fazer uma torre de Hanoi:
+http://www.raywenderlich.com/12065/how-to-create-a-simple-android-game
+
+Bons tutoriais:
+http://stuartmct.co.uk/
+
+Esse tem um conjunto de tutoriais bem explicados e com videos:
+http://www.mybringback.com/series/andengine-gles2-android-game-development/
