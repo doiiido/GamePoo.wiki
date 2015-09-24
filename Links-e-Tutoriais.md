@@ -27,3 +27,6 @@ http://stuartmct.co.uk/
 
 Esse tem um conjunto de tutoriais bem explicados e com videos:
 http://www.mybringback.com/series/andengine-gles2-android-game-development/
+
+Link para um bom de sprites:
+http://bevouliin.com/
